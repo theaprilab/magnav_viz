@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>magnav_viz</name>
+  <version>0.0.1</version>
+  <description>This package visualizes the magnav particle filter for localization as well as the information driven method that is used for navigation.</description>
+  <maintainer email="apenumarti@ufl.edu">aditya</maintainer>
+  <license>MIT</license>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
