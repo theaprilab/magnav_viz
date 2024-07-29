@@ -82,7 +82,7 @@ class MagNavViz(Node):
                 Twist, f"/{robot_namespace}/cmd_vel", self.cmd_vel_callback, 1
             ),
         ]
-
+        self.info_viz = self.declare_parameter("info_viz",False).value
         map_file = self.declare_parameter("data_file", "data.csv").value
         self.cov = np.zeros((3, 3))
         self.pf = ParticleFilter(

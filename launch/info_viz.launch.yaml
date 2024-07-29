@@ -1,0 +1,18 @@
+launch:
+
+    - node:
+          pkg: "info_magnav"
+          exec: "magnav_viz"
+          param:
+          -
+              name: "data_file"
+              value: "april_map.csv"
+          -
+              name: "map_img_file"
+              value: "april_lab_map.png"
+          -
+              name: "angle_min"
+              value: -20
+          -   
+              name: "angle_max"
+              value: 20
