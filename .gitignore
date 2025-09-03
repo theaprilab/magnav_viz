@@ -1,0 +1,10 @@
+build/
+log/
+install/
+.vscode/
+.DS_Store
+* .pyc -f
+__pycache__/
+*.cypthon-310.pyc
+.zed/
+compile_commands.json
